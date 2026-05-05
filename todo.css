@@ -1,0 +1,163 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url(seanature.jpg) no-repeat center/cover;
+    margin: 0;
+}
+
+.header{
+    align-items:right;
+    display:flex;
+} 
+
+.header img{
+    width:60px;
+    height:60px;
+    margin-right:100px;
+}
+
+
+/* Container */
+.container {
+    background: url(mystical-ocean-depths-stockcake.webp) no-repeat center/cover;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    width:90%;
+    max-width:400px;
+    text-align: center;
+    position: relative;
+}
+
+/* Title */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* Form */
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+form input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 4px;
+}
+
+form button {
+    padding: 10px;
+    border: none;
+    background-color: rgb(41, 88, 90);
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: rgb(95, 112, 143);
+}
+
+/* List */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    width:90%;
+    background-color: rgb(125, 152, 160);
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+
+    word-wrap: break-word;
+    overflow-wrap:break-word;
+    word-break: break-word;
+}
+
+li span{
+    flex:1;
+    max-width:80%;
+    overflow-wrap:break-word;
+}
+li button {
+    border: none;
+    background-color: rgb(148, 51, 34);
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+    flex-shrink:0;
+}
+
+li button:hover {
+    background-color: indianred;
+}
+
+img{
+    height:100px;
+    width:100px;
+    position:absolute;
+    border-radius:10px;
+    object-fit:cover;
+}
+
+/* 🔹 Tablets */
+@media (max-width: 768px) {
+    .container {
+        width: 80%;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
+   
+
+/* 🔹 Mobile */
+@media (max-width: 480px) {
+    body {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .container {
+        width: 100%;
+        box-shadow: none;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    li {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    li button {
+        width: 100%;
+    }
+}
+
+/* 🔹 Large screens */
+@media (min-width: 1200px) {
+    .container {
+        width: 400px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}
